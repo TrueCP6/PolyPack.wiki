@@ -8,9 +8,6 @@
 - [Vanilla Excavators](https://www.curseforge.com/minecraft/mc-mods/vanilla-excavators)
 - [Harvest Scythes](https://www.curseforge.com/minecraft/mc-mods/harvest-scythes)
 
-### Redstone And Tech
-- [Automated Crafting](https://www.curseforge.com/minecraft/mc-mods/automated-crafting)
-
 ### Quality Of Life
 - [Baila](https://github.com/TheEpicBlock/baila)
 - [Charm](https://www.curseforge.com/minecraft/mc-mods/charm)
@@ -18,8 +15,11 @@
 - [Flora Doubling](https://www.curseforge.com/minecraft/mc-mods/flora-doubling-fabric)
 - [Lapis Reserve](https://www.curseforge.com/minecraft/mc-mods/lapis-reserve)
 - [Quick Shulker](https://www.curseforge.com/minecraft/mc-mods/quick-shulker)
-- [Bow Infinity Fix](https://www.curseforge.com/minecraft/mc-mods/bow-infinity-fix)
 - [Door(s) Coupling](https://www.curseforge.com/minecraft/mc-mods/couplings-for-fabric-updated)
+- [Fabrication](https://www.curseforge.com/minecraft/mc-mods/fabrication)
+- [Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet)
+- [Carpet Extra](https://www.curseforge.com/minecraft/mc-mods/carpet-extra)
+- [Not Enough Crashes](https://www.curseforge.com/minecraft/mc-mods/not-enough-crashes)
 
 ### World Generation
 - [YUNG's Better Caves](https://www.curseforge.com/minecraft/mc-mods/yungs-better-caves-fabric)
@@ -35,13 +35,13 @@
 
 ### Dimensions
 - [World Blender](https://www.curseforge.com/minecraft/mc-mods/world-blender-fabric)
+- [The Bumblezone](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-fabric)
 
 ### Server Utility
 - [Flan](https://www.curseforge.com/minecraft/mc-mods/flan)
 - [Fabric Chunk Pregenerator](https://www.curseforge.com/minecraft/mc-mods/chunk-pregenerator-fabric)
 
 ### Optimisation
-- [Fat Experience Orbs](https://www.curseforge.com/minecraft/mc-mods/fat-experience-orbs)
 - [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium)
 - [Overworld Two](https://www.curseforge.com/minecraft/mc-mods/overworld-two)
 - [Phosphor](https://www.curseforge.com/minecraft/mc-mods/phosphor)
